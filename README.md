@@ -142,6 +142,7 @@
 ## Websites
 
 - [Dashword](https://www.dashword.net/) - News, guides, reviews, opinions, lists and all kinds of stories
+- [Demon Index](https://demonindex.com/cards) - Search Geometry Dash levels featured in Extreme Demon Gacha by card value, creator, and pack odds
 - [Demonlist](https://pointercrate.com/demonlist/) - Extreme demons ranked by difficulty based on player opinions
 - [Extreme Demon Roulette](https://matcool.github.io/extreme-demon-roulette/) - Reach a minimum percent that increases every level through a random list of extreme demons
 - [GD Assistance](https://meinmind.me/en/gda/home) - Support FAQs and creator-based help all in one place
